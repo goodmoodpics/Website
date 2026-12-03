@@ -713,6 +713,125 @@
           "video": "https://vimeo.com/223056274/104f786839"
         }
       ]
+    },
+    {
+      "title": "The Woman Who Could Read the Minds of Dogs",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Feature Film (2026) — Writer & Director",
+      "posterImage": "images/mp-dogs.jpg",
+      "summary": "Vicky, an aspiring dancer from Madrid, is working as an au pair for a New York City family. When rumors surface about a violent unhoused man roaming Prospect Park, she must confront these escalating threats while searching for the missing family dog.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Teaser",
+          "video": "https://vimeo.com/1030355897/7295bde8d5"
+        }
+      ]
+    },
+    {
+      "title": "Goodnight, Moon",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Film (2023) — Co-Writer & Director",
+      "posterImage": "images/mp-goodnight-moon.jpg",
+      "summary": "Stephen Gailule wants closure. After hijacking his father’s ashes, he makes a suburban pilgrimage, trespassing onto the grounds of his childhood home. Warsaw and Atlanta Film Festivals (in competition).",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/1076413888"
+        }
+      ]
+    },
+    {
+      "title": "We Call Him Super",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Documentary (2022) — Director & Editor",
+      "posterImage": "images/mp-we-call-him-super.jpg",
+      "summary": "A Brooklyn building superintendent narrates his own immigration story and re-examines his vision of America. Acquired by The New Yorker.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/764661301/3eee8b876d"
+        }
+      ]
+    },
+    {
+      "title": "Pigeon",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Film (2020) — Writer & Director",
+      "posterImage": "images/mp-pigeon.jpg",
+      "summary": "Vimeo Staff Pick.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/404648675"
+        }
+      ]
+    },
+    {
+      "title": "The Vale of Cashmere",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Film (2018) — Co-Director",
+      "posterImage": "images/mp-vale-of-cashmere.jpg",
+      "summary": "Vimeo Staff Pick.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/263034256"
+        }
+      ]
+    },
+    {
+      "title": "BAD DOG",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Film (2017) — Writer & Director",
+      "posterImage": "images/mp-bad-dog.jpg",
+      "summary": "Vimeo Staff Pick, Directors Notes, Athens International Film and Video Festival.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/183956348"
+        }
+      ]
+    },
+    {
+      "title": "Desert Hopes",
+      "client": "Michael Patten",
+      "tags": [
+        "Films"
+      ],
+      "format": "Short Film (2013) — Writer & Director",
+      "posterImage": "images/mp-desert-hopes.jpg",
+      "summary": "Slamdance and International Film Festival Rotterdam.",
+      "shareOnly": true,
+      "cuts": [
+        {
+          "label": "Full film",
+          "video": "https://vimeo.com/56361626"
+        }
+      ]
     }
   ]
 }

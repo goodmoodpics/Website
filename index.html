@@ -1140,7 +1140,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     const data = await res.json();
 
     // ---- projects ----
-    const projects = Array.isArray(data.projects) ? data.projects : [];
+    const projects = (Array.isArray(data.projects) ? data.projects : []).filter(p => !p.shareOnly);  // shareOnly = Michael's films: share links only, not the homepage grid
     PROJECTS = projects.map((p, i) => ({
       ...p,
       id: i,
